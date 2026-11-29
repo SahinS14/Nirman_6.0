@@ -1,0 +1,11 @@
+feature,meaning,direction
+external_outflow_ratio,External debits relative to inflow,higher risk
+mean_liquidity_ratio,Mean balance relative to inflow,lower risk
+minimum_liquidity_ratio,Minimum balance relative to inflow,lower risk
+ending_liquidity_ratio,Ending balance relative to inflow,lower risk
+negative_balance_share,Share of periods with negative balance,higher risk
+low_liquidity_share,Share of periods with low liquidity,higher risk
+deficit_month_share,Share of months where debits exceed inflow,higher risk
+low_surplus_month_share,Share of months with low surplus,higher risk
+inflow_variation,Variation in monthly inflows,higher risk
+obligations_ratio,Recurring obligations relative to inflow,higher risk
