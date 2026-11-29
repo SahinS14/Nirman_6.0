@@ -66,7 +66,7 @@
   <g fill="#4777e8">
     <path d="M342 325 l12 8 -12 8z"/><path d="M660 325 l12 8 -12 8z"/><path d="M1020 325 l12 8 -12 8z"/><path d="M1340 325 l12 8 -12 8z"/>
   </g>
-  <text x="312" y="320" class="note">HTTPS REST</text>
+  <text x="306" y="292" class="note">HTTPS</text>
 
   <rect x="352" y="486" width="608" height="132" rx="20" fill="#f2f5f9" stroke="#d7e0ec"/>
   <text x="378" y="528" class="head">Private persistence</text>
