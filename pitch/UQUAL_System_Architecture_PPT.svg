@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <rect x="0" y="0" width="12" height="900" fill="#3d9295"/>
+  <style>
+    .eyebrow{font:700 18px Arial,sans-serif;letter-spacing:4px;fill:#3d9295}
+    .title{font:700 38px Arial,sans-serif;fill:#102746}
+    .subtitle{font:400 18px Arial,sans-serif;fill:#5f718b}
+    .section{font:700 16px Arial,sans-serif;letter-spacing:3px;fill:#3d9295}
+    .head{font:700 22px Arial,sans-serif;fill:#102746}
+    .body{font:400 16px Arial,sans-serif;fill:#526b8b}
+    .darkhead{font:700 22px Arial,sans-serif;fill:#ffffff}
+    .darkbody{font:400 16px Arial,sans-serif;fill:#ffffff}
+    .note{font:400 13px Arial,sans-serif;fill:#5f718b}
+  </style>
+  <text x="72" y="68" class="eyebrow">UQUAL · SYSTEM ARCHITECTURE</text>
+  <text x="72" y="122" class="title">From statement upload to explainable financial profile</text>
+  <text x="72" y="156" class="subtitle">Current implementation flow; future institutional integrations are separated below</text>
+
+  <text x="72" y="210" class="section">CLIENT</text>
+  <text x="352" y="210" class="section">API &amp; IDENTITY</text>
+  <text x="670" y="210" class="section">PROCESSING</text>
+  <text x="1030" y="210" class="section">INTELLIGENCE</text>
+  <text x="1350" y="210" class="section">OUTPUT</text>
+
+  <g stroke="#8bc5c5" stroke-width="1">
+    <rect x="72" y="238" width="230" height="190" rx="22" fill="#e8f4f2"/>
+    <rect x="352" y="238" width="250" height="190" rx="22" fill="#f2f5f9" stroke="#d7e0ec"/>
+    <rect x="670" y="238" width="290" height="190" rx="22" fill="#eaf1ff" stroke="#a9c3f6"/>
+    <rect x="1030" y="238" width="250" height="190" rx="22" fill="#102746" stroke="#102746"/>
+    <rect x="1350" y="238" width="178" height="190" rx="22" fill="#e8f4f2"/>
+  </g>
+
+  <text x="96" y="278" class="head">Android app</text>
+  <text x="96" y="313" class="body">Login and consent</text>
+  <text x="96" y="341" class="body">Statement upload</text>
+  <text x="96" y="369" class="body">Dashboard and passport</text>
+  <text x="96" y="397" class="body">Expo · React Native</text>
+
+  <text x="376" y="278" class="head">FastAPI service</text>
+  <text x="376" y="313" class="body">Authentication and sessions</text>
+  <text x="376" y="341" class="body">Owner-scoped REST routes</text>
+  <text x="376" y="369" class="body">Upload and consent checks</text>
+  <text x="376" y="397" class="body">Python · Uvicorn · Pydantic</text>
+
+  <text x="694" y="278" class="head">Statement processor</text>
+  <text x="694" y="313" class="body">CSV · XLSX · text PDF parsing</text>
+  <text x="694" y="341" class="body">Normalize and reconcile ledger</text>
+  <text x="694" y="369" class="body">Classify and engineer features</text>
+  <text x="694" y="397" class="body">Pandas · NumPy · parsers</text>
+
+  <text x="1054" y="278" class="darkhead">Scoring engine</text>
+  <text x="1054" y="313" class="darkbody">Behaviour Index 0–100</text>
+  <text x="1054" y="341" class="darkbody">XGBoost research model</text>
+  <text x="1054" y="369" class="darkbody">SHAP factor explanations</text>
+  <text x="1054" y="397" class="darkbody">What-if cash-flow scenarios</text>
+
+  <text x="1374" y="278" class="head">User output</text>
+  <text x="1374" y="313" class="body">Score and trends</text>
+  <text x="1374" y="341" class="body">Evidence rows</text>
+  <text x="1374" y="369" class="body">Coach insights</text>
+  <text x="1374" y="397" class="body">PDF passport</text>
+
+  <g fill="none" stroke="#4777e8" stroke-width="3">
+    <path d="M302 333 H352"/><path d="M602 333 H670"/><path d="M960 333 H1030"/><path d="M1280 333 H1350"/>
+  </g>
+  <g fill="#4777e8">
+    <path d="M342 325 l12 8 -12 8z"/><path d="M660 325 l12 8 -12 8z"/><path d="M1020 325 l12 8 -12 8z"/><path d="M1340 325 l12 8 -12 8z"/>
+  </g>
+  <text x="312" y="320" class="note">HTTPS REST</text>
+
+  <rect x="352" y="486" width="608" height="132" rx="20" fill="#f2f5f9" stroke="#d7e0ec"/>
+  <text x="378" y="528" class="head">Private persistence</text>
+  <text x="378" y="558" class="body">SQLite personal database · AES-256-GCM encrypted vault</text>
+  <text x="378" y="587" class="body">Accounts · jobs · statements · normalized ledgers · assessments</text>
+  <path d="M477 428 V486" fill="none" stroke="#4777e8" stroke-width="3"/>
+  <path d="M815 428 V486" fill="none" stroke="#4777e8" stroke-width="3"/>
+  <g fill="#4777e8"><path d="M469 476 l8 12 8-12z"/><path d="M807 476 l8 12 8-12z"/></g>
+
+  <rect x="72" y="692" width="1456" height="112" rx="20" fill="#f7f9fc" stroke="#9eafc7" stroke-width="2" stroke-dasharray="8 7"/>
+  <text x="98" y="732" class="section">FUTURE PARTNER INTEGRATIONS</text>
+  <text x="98" y="770" class="body">Account Aggregator consent rail · bank/NBFC repayment validation · lender decision-support APIs</text>
+  <text x="98" y="792" class="note">These are planned extension points and are not required for the current demo.</text>
+
+  <text x="72" y="852" class="note">UQUAL separates transparent financial behaviour measurement from the research model; neither is an automatic lending decision.</text>
+</svg>
