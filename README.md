@@ -6,6 +6,8 @@ The redesigned Android personal app is in [mobile/](mobile/README.md), with emai
 
 For the judge-facing architecture, data flow, technology map and implementation boundaries, see [UQUAL system architecture](docs/ARCHITECTURE.md).
 
+The complete benchmark package is in [benchmark/](benchmark/README.md), including PNG charts, reproducible CSV/JSON evidence, feature contract, model cards and saved research model artifacts.
+
 The v0.3 [backend](docs/BACKEND.md) adds encrypted personal accounts, durable processing jobs, CSV/XLSX and supported text-PDF ingestion, ledger reconciliation, original downloads and normalized transaction APIs. Run `.venv/bin/python scripts/run_mobile_backend.py`, then open http://127.0.0.1:8000/docs. The installed APK remains v0.2. Updated v0.3 app source uses processing jobs; see [internet deployment](docs/PUBLIC_DEPLOYMENT.md) for the prepared Oracle/HTTPS deployment and connected APK build. The public trial backend is deployed; see the current hosting status above.
 
 The enhanced synthetic **v2** model is trained and available at `artifacts/synthetic-india-v2/model.joblib`. It uses 10 direction-constrained cashflow features, reconciles ledgers, and fixes the tested expense/reserve reversals and matched-transfer sensitivity. The API demo endpoint defaults to v2. See [v2 results and commands](docs/ENHANCED_MODEL_V2.md), including a fresh 3,000-profile synthetic evaluation and the remaining limitations.

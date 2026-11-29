@@ -1,0 +1,19 @@
+{
+  "package_scope": "UQUAL research and demonstration benchmarks",
+  "behaviour_index": {
+    "type": "transparent_weighted_index",
+    "weights": {
+      "income_consistency": 0.20,
+      "spending_control": 0.20,
+      "savings_capacity": 0.20,
+      "recurring_obligations": 0.15,
+      "cashflow_stability": 0.25
+    }
+  },
+  "models": [
+    {"name": "synthetic-india-v2", "algorithm": "XGBoost + calibration", "test_rows": 3132, "roc_auc": 0.9180975848, "pr_auc": 0.5749071835, "brier": 0.0805002620, "data_origin": "fully synthetic"},
+    {"name": "berka-robust-v1", "algorithm": "LightGBM + calibration", "test_rows": 41, "roc_auc": 0.8771929825, "pr_auc": 0.2888888889, "brier": 0.0738667474, "data_origin": "public Berka loan history"},
+    {"name": "gmsc-final", "algorithm": "XGBoost + calibration", "test_rows": 22500, "roc_auc": 0.8714441524, "pr_auc": 0.4126866788, "brier": 0.0485046847, "data_origin": "public borrower table"}
+  ],
+  "claim_boundary": "No real Indian repayment validation; no CIBIL replacement; no automatic lending approval."
+}

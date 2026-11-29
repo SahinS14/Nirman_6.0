@@ -1,0 +1,391 @@
+{
+  "dataset": "gmsc",
+  "data_summary": {
+    "rows": 150000,
+    "positive_outcomes": 10026,
+    "target": "Serious delinquency within two years (source definition)",
+    "sampling": "None",
+    "statement_model": false,
+    "limitation": "Borrower/credit-history table, not statement-derived cashflow validation"
+  },
+  "feature_version": "gmsc-v1",
+  "model_name": "xgboost-2",
+  "research_only": true,
+  "indian_validation": false,
+  "split_method": "random stratified, customer-disjoint; no date supplied",
+  "partitions": {
+    "train": {
+      "rows": 82500,
+      "positive_outcomes": 5514
+    },
+    "validation": {
+      "rows": 22500,
+      "positive_outcomes": 1504
+    },
+    "calibration": {
+      "rows": 22500,
+      "positive_outcomes": 1504
+    },
+    "test": {
+      "rows": 22500,
+      "positive_outcomes": 1504
+    }
+  },
+  "feature_count": 10,
+  "removed_train_constant_features": [],
+  "selection_metric": "Validation ROC-AUC",
+  "threshold_policy": "Maximum validation F2, not a lending policy",
+  "test": {
+    "n": 22500,
+    "positive_outcomes": 1504,
+    "positive_rate": 0.06684444444444444,
+    "roc_auc": 0.8714441523562745,
+    "pr_auc": 0.41268667880304644,
+    "ks": 0.5808365727210452,
+    "gini": 0.742888304712549,
+    "brier": 0.04850468469670211,
+    "log_loss": 0.17524975639952955,
+    "threshold": 0.11377832301148275,
+    "precision": 0.30771624144368387,
+    "recall": 0.6575797872340425,
+    "false_positive_rate": 0.1059725662030863,
+    "confusion_matrix": {
+      "tn": 18771,
+      "fp": 2225,
+      "fn": 515,
+      "tp": 989
+    },
+    "calibration_bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "count": 18824,
+        "predicted": 0.0268528708695314,
+        "observed": 0.024861878453038673
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 1760,
+        "predicted": 0.13782108802036938,
+        "observed": 0.15397727272727274
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.30000000000000004,
+        "count": 680,
+        "predicted": 0.24659992679245352,
+        "observed": 0.25441176470588234
+      },
+      {
+        "lower": 0.30000000000000004,
+        "upper": 0.4,
+        "count": 427,
+        "predicted": 0.3457899973713163,
+        "observed": 0.3629976580796253
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 326,
+        "predicted": 0.4480344664735431,
+        "observed": 0.4233128834355828
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6000000000000001,
+        "count": 230,
+        "predicted": 0.5519601988999374,
+        "observed": 0.5739130434782609
+      },
+      {
+        "lower": 0.6000000000000001,
+        "upper": 0.7000000000000001,
+        "count": 150,
+        "predicted": 0.6465330623037759,
+        "observed": 0.62
+      },
+      {
+        "lower": 0.7000000000000001,
+        "upper": 0.8,
+        "count": 77,
+        "predicted": 0.7412217488837171,
+        "observed": 0.7142857142857143
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 26,
+        "predicted": 0.8397483134699949,
+        "observed": 0.7307692307692307
+      }
+    ]
+  },
+  "test_uncalibrated": {
+    "n": 22500,
+    "positive_outcomes": 1504,
+    "positive_rate": 0.06684444444444444,
+    "roc_auc": 0.8714441523562745,
+    "pr_auc": 0.41268667880304644,
+    "ks": 0.5808365727210452,
+    "gini": 0.742888304712549,
+    "brier": 0.04850823813771673,
+    "log_loss": 0.17523580171971306,
+    "threshold": 0.5,
+    "precision": 0.6182572614107884,
+    "recall": 0.1981382978723404,
+    "false_positive_rate": 0.008763574014097924,
+    "confusion_matrix": {
+      "tn": 20812,
+      "fp": 184,
+      "fn": 1206,
+      "tp": 298
+    },
+    "calibration_bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "count": 18863,
+        "predicted": 0.026620032265782356,
+        "observed": 0.025075544717171182
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 1729,
+        "predicted": 0.13779933750629425,
+        "observed": 0.15558126084441873
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.30000000000000004,
+        "count": 680,
+        "predicted": 0.24645455181598663,
+        "observed": 0.2529411764705882
+      },
+      {
+        "lower": 0.30000000000000004,
+        "upper": 0.4,
+        "count": 421,
+        "predicted": 0.34568774700164795,
+        "observed": 0.36342042755344417
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 325,
+        "predicted": 0.44754132628440857,
+        "observed": 0.4276923076923077
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6000000000000001,
+        "count": 229,
+        "predicted": 0.5516200661659241,
+        "observed": 0.5720524017467249
+      },
+      {
+        "lower": 0.6000000000000001,
+        "upper": 0.7000000000000001,
+        "count": 150,
+        "predicted": 0.6463396549224854,
+        "observed": 0.62
+      },
+      {
+        "lower": 0.7000000000000001,
+        "upper": 0.8,
+        "count": 77,
+        "predicted": 0.7413738369941711,
+        "observed": 0.7142857142857143
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 26,
+        "predicted": 0.8401473164558411,
+        "observed": 0.7307692307692307
+      }
+    ]
+  },
+  "test_ci": {
+    "roc_auc": {
+      "lower_95": 0.8617134131726039,
+      "upper_95": 0.8808235468650855,
+      "valid_resamples": 500
+    },
+    "pr_auc": {
+      "lower_95": 0.3873386821901175,
+      "upper_95": 0.43908534368299057,
+      "valid_resamples": 500
+    },
+    "brier": {
+      "lower_95": 0.0465473521857046,
+      "upper_95": 0.050555214332284173,
+      "valid_resamples": 500
+    }
+  },
+  "majority_baseline": {
+    "n": 22500,
+    "positive_outcomes": 1504,
+    "positive_rate": 0.06684444444444444,
+    "roc_auc": 0.5,
+    "pr_auc": 0.06684444444444444,
+    "ks": 0.0,
+    "gini": 0.0,
+    "brier": 0.0623762647566575,
+    "log_loss": 0.24539893930668363,
+    "threshold": 0.11377832301148275,
+    "precision": 0.0,
+    "recall": 0.0,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": {
+      "tn": 20996,
+      "fp": 0,
+      "fn": 1504,
+      "tp": 0
+    },
+    "calibration_bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "count": 22500,
+        "predicted": 0.06683636363636361,
+        "observed": 0.06684444444444444
+      }
+    ]
+  },
+  "validation": {
+    "n": 22500,
+    "positive_outcomes": 1504,
+    "positive_rate": 0.06684444444444444,
+    "roc_auc": 0.862650193248562,
+    "pr_auc": 0.4102899221691866,
+    "ks": 0.5791277872583633,
+    "gini": 0.7253003864971239,
+    "brier": 0.04889403451554774,
+    "log_loss": 0.17799147530781956,
+    "threshold": 0.11377832301148275,
+    "precision": 0.2994420334779913,
+    "recall": 0.6422872340425532,
+    "false_positive_rate": 0.10763955039055058,
+    "confusion_matrix": {
+      "tn": 18736,
+      "fp": 2260,
+      "fn": 538,
+      "tp": 966
+    },
+    "calibration_bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "count": 18806,
+        "predicted": 0.026759588466041474,
+        "observed": 0.026534084866531957
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 1820,
+        "predicted": 0.13858467649251152,
+        "observed": 0.13846153846153847
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.30000000000000004,
+        "count": 646,
+        "predicted": 0.24508325497322758,
+        "observed": 0.2770897832817337
+      },
+      {
+        "lower": 0.30000000000000004,
+        "upper": 0.4,
+        "count": 465,
+        "predicted": 0.3440422928433614,
+        "observed": 0.3204301075268817
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 304,
+        "predicted": 0.4484348223605255,
+        "observed": 0.47368421052631576
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6000000000000001,
+        "count": 216,
+        "predicted": 0.5463204022207893,
+        "observed": 0.5462962962962963
+      },
+      {
+        "lower": 0.6000000000000001,
+        "upper": 0.7000000000000001,
+        "count": 122,
+        "predicted": 0.6484041181932417,
+        "observed": 0.5737704918032787
+      },
+      {
+        "lower": 0.7000000000000001,
+        "upper": 0.8,
+        "count": 90,
+        "predicted": 0.7442036199732163,
+        "observed": 0.7222222222222222
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 27,
+        "predicted": 0.8423828548742667,
+        "observed": 0.8888888888888888
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "count": 4,
+        "predicted": 0.9089918286758369,
+        "observed": 1.0
+      }
+    ]
+  },
+  "prediction_psi_train_to_test": 0.000478143852763584,
+  "calibration_slope": 0.9963176223319842,
+  "feature_missingness_train": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.0,
+    "age": 0.0,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+    "DebtRatio": 0.0,
+    "MonthlyIncome": 0.19716363636363637,
+    "NumberOfOpenCreditLinesAndLoans": 0.0,
+    "NumberOfTimes90DaysLate": 0.0,
+    "NumberRealEstateLoansOrLines": 0.0,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+    "NumberOfDependents": 0.026848484848484847
+  },
+  "dataframe_sha256": "6fc34b9897dde701e66fe9751ef32a474134a729d6ecd9e00e815e94233344f9",
+  "config": {
+    "seed": 42,
+    "jobs": 4,
+    "trials_per_family": 3,
+    "trees": 400,
+    "bootstrap_iterations": 500
+  },
+  "runtime_seconds": 29.85617558299964,
+  "environment": {
+    "python": "3.11.6",
+    "platform": "macOS-27.2-arm64-arm-64bit",
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.6.1",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.0.2",
+    "shap": "0.48.0"
+  },
+  "readiness": {
+    "approved_for_lending": false,
+    "warnings": [
+      "No chronological validation: source data lacks an assessment date",
+      "No Indian statement-linked repayment validation or fairness approval"
+    ]
+  },
+  "artifact_sha256": "e37dd486ebb84e9a73aa46f65b3bca40d29767efa1aab4adb23dffb54c6deab4"
+}
